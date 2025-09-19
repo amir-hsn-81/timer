@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Persian Timer App",
+  "description": "A simple, beautiful timer and stopwatch application with lap functionality, designed with a clean UI and persistence using local storage. The interface is in Persian.",
+  "requestFramePermissions": []
+}
